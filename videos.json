@@ -1,13 +1,57 @@
 {
   "kind": "youtube#searchListResponse",
-  "etag": "EnQ4dGMfiuF-sLc22iefIzHPLNo",
+  "etag": "b-UhJYh6Duqi_Ld7iUGWsnjBVa4",
   "nextPageToken": "CDIQAA",
   "regionCode": "US",
   "pageInfo": {
-    "totalResults": 404,
+    "totalResults": 407,
     "resultsPerPage": 50
   },
   "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "hjddAnlpH7YpGXldmnG_2vtdLdg",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "mQf_CLuZQ0U"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-29T16:03:28Z",
+        "channelId": "UCLuWhw8fYakYDzM9SlNXVKg",
+        "title": "Adoração Sem Máscaras: Do Ritual à Entrega Total - Pr. Marcio Soares",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/mQf_CLuZQ0U/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/mQf_CLuZQ0U/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/mQf_CLuZQ0U/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/mQf_CLuZQ0U/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/mQf_CLuZQ0U/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "IGREJA NOVA VIDA DE BOTAFOGO",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-29T16:03:28Z"
+      }
+    },
     {
       "kind": "youtube#searchResult",
       "etag": "7U-PL-jNUQoBXxhwtcloM7cmqXs",
@@ -94,50 +138,6 @@
         "channelTitle": "IGREJA NOVA VIDA DE BOTAFOGO",
         "liveBroadcastContent": "none",
         "publishTime": "2026-11-22T20:28:26Z"
-      }
-    },
-    {
-      "kind": "youtube#searchResult",
-      "etag": "tc5sxqkDI7DEwgwK9BuVobrklSc",
-      "id": {
-        "kind": "youtube#video",
-        "videoId": "PFyDkicLdgk"
-      },
-      "snippet": {
-        "publishedAt": "2026-11-19T12:51:06Z",
-        "channelId": "UCLuWhw8fYakYDzM9SlNXVKg",
-        "title": "Na Oficina do Oleiro: Do Quebrantamento à Restauração - Pr. Marcio Soares",
-        "description": "",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/PFyDkicLdgk/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/PFyDkicLdgk/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/PFyDkicLdgk/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/PFyDkicLdgk/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/PFyDkicLdgk/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "IGREJA NOVA VIDA DE BOTAFOGO",
-        "liveBroadcastContent": "none",
-        "publishTime": "2026-11-19T12:51:06Z"
       }
     }
   ]
