@@ -1,13 +1,57 @@
 {
   "kind": "youtube#searchListResponse",
-  "etag": "b-UhJYh6Duqi_Ld7iUGWsnjBVa4",
+  "etag": "BjD5YqC36-OA4VYtxBVfPggljpY",
   "nextPageToken": "CDIQAA",
   "regionCode": "US",
   "pageInfo": {
-    "totalResults": 407,
+    "totalResults": 408,
     "resultsPerPage": 50
   },
   "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "tNSzvvfo3h2qzAa2uicMQlfDZbM",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "JLjTAsSMkW4"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-30T01:39:39Z",
+        "channelId": "UCLuWhw8fYakYDzM9SlNXVKg",
+        "title": "Culto de Domingo - Pr. Luiz Carlos",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/JLjTAsSMkW4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/JLjTAsSMkW4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/JLjTAsSMkW4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/JLjTAsSMkW4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/JLjTAsSMkW4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "IGREJA NOVA VIDA DE BOTAFOGO",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-30T01:39:39Z"
+      }
+    },
     {
       "kind": "youtube#searchResult",
       "etag": "hjddAnlpH7YpGXldmnG_2vtdLdg",
@@ -94,50 +138,6 @@
         "channelTitle": "IGREJA NOVA VIDA DE BOTAFOGO",
         "liveBroadcastContent": "none",
         "publishTime": "2026-11-23T10:06:41Z"
-      }
-    },
-    {
-      "kind": "youtube#searchResult",
-      "etag": "Ip8zgB4g70VYq7YSpI96wkeJjsM",
-      "id": {
-        "kind": "youtube#video",
-        "videoId": "4meOTZFAX6c"
-      },
-      "snippet": {
-        "publishedAt": "2026-11-22T20:28:26Z",
-        "channelId": "UCLuWhw8fYakYDzM9SlNXVKg",
-        "title": "O Preço da Unidade: Confrontando a Imaturidade na Casa De Deus - Pr. Marcio Soares",
-        "description": "",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/4meOTZFAX6c/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/4meOTZFAX6c/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/4meOTZFAX6c/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/4meOTZFAX6c/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/4meOTZFAX6c/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "IGREJA NOVA VIDA DE BOTAFOGO",
-        "liveBroadcastContent": "none",
-        "publishTime": "2026-11-22T20:28:26Z"
       }
     }
   ]
