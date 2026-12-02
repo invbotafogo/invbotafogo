@@ -19,7 +19,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:semanal-0-0830@invbotafogo.com.br
-DTSTAMP:20261123T104508Z
+DTSTAMP:20261202T012201Z
 DTSTART;TZID=America/Sao_Paulo:20260104T083000
 DURATION:PT1H
 RRULE:FREQ=WEEKLY;BYDAY=SU
@@ -29,7 +29,7 @@ URL:https://invbotafogo.com.br/
 END:VEVENT
 BEGIN:VEVENT
 UID:semanal-0-1000@invbotafogo.com.br
-DTSTAMP:20261123T104508Z
+DTSTAMP:20261202T012201Z
 DTSTART;TZID=America/Sao_Paulo:20260104T100000
 DURATION:PT2H
 RRULE:FREQ=WEEKLY;BYDAY=SU
@@ -39,7 +39,7 @@ URL:https://invbotafogo.com.br/
 END:VEVENT
 BEGIN:VEVENT
 UID:semanal-0-1900@invbotafogo.com.br
-DTSTAMP:20261123T104508Z
+DTSTAMP:20261202T012201Z
 DTSTART;TZID=America/Sao_Paulo:20260104T190000
 DURATION:PT2H
 RRULE:FREQ=WEEKLY;BYDAY=SU
@@ -49,7 +49,7 @@ URL:https://invbotafogo.com.br/
 END:VEVENT
 BEGIN:VEVENT
 UID:semanal-0-1800@invbotafogo.com.br
-DTSTAMP:20261123T104508Z
+DTSTAMP:20261202T012201Z
 DTSTART;TZID=America/Sao_Paulo:20260104T180000
 DURATION:PT1H
 RRULE:FREQ=WEEKLY;BYDAY=SU
@@ -59,7 +59,7 @@ URL:https://invbotafogo.com.br/
 END:VEVENT
 BEGIN:VEVENT
 UID:semanal-3-1930@invbotafogo.com.br
-DTSTAMP:20261123T104508Z
+DTSTAMP:20261202T012201Z
 DTSTART;TZID=America/Sao_Paulo:20260107T193000
 DURATION:PT2H
 RRULE:FREQ=WEEKLY;BYDAY=WE
@@ -69,7 +69,7 @@ URL:https://invbotafogo.com.br/
 END:VEVENT
 BEGIN:VEVENT
 UID:semanal-4-0715@invbotafogo.com.br
-DTSTAMP:20261123T104508Z
+DTSTAMP:20261202T012201Z
 DTSTART;TZID=America/Sao_Paulo:20260101T071500
 DURATION:PT1H
 RRULE:FREQ=WEEKLY;BYDAY=TH
@@ -78,10 +78,19 @@ LOCATION:Rua da Matriz\, 95 - Botafogo\, Rio de Janeiro - RJ\, 22260-100
 URL:https://invbotafogo.com.br/
 END:VEVENT
 BEGIN:VEVENT
+UID:mensal-20261205T0800-consagracao@invbotafogo.com.br
+DTSTAMP:20261202T012201Z
+DTSTART;TZID=America/Sao_Paulo:20261205T080000
+DURATION:PT1H30M
+SUMMARY:Consagração — Obreiros
+LOCATION:Rua da Matriz\, 95 - Botafogo\, Rio de Janeiro - RJ\, 22260-100
+URL:https://invbotafogo.com.br/
+END:VEVENT
+BEGIN:VEVENT
 UID:semanal-0-1000@invbotafogo.com.br
-RECURRENCE-ID;TZID=America/Sao_Paulo:20261101T100000
-DTSTAMP:20261123T104508Z
-DTSTART;TZID=America/Sao_Paulo:20261101T100000
+RECURRENCE-ID;TZID=America/Sao_Paulo:20261206T100000
+DTSTAMP:20261202T012201Z
+DTSTART;TZID=America/Sao_Paulo:20261206T100000
 DURATION:PT2H
 SUMMARY:Culto — Ceia do Senhor
 LOCATION:Rua da Matriz\, 95 - Botafogo\, Rio de Janeiro - RJ\, 22260-100
@@ -89,28 +98,19 @@ URL:https://invbotafogo.com.br/
 END:VEVENT
 BEGIN:VEVENT
 UID:semanal-0-1900@invbotafogo.com.br
-RECURRENCE-ID;TZID=America/Sao_Paulo:20261101T190000
-DTSTAMP:20261123T104508Z
-DTSTART;TZID=America/Sao_Paulo:20261101T190000
+RECURRENCE-ID;TZID=America/Sao_Paulo:20261206T190000
+DTSTAMP:20261202T012201Z
+DTSTART;TZID=America/Sao_Paulo:20261206T190000
 DURATION:PT2H
 SUMMARY:Culto — Ceia do Senhor
 LOCATION:Rua da Matriz\, 95 - Botafogo\, Rio de Janeiro - RJ\, 22260-100
 URL:https://invbotafogo.com.br/
 END:VEVENT
 BEGIN:VEVENT
-UID:mensal-20261107T0800-consagracao@invbotafogo.com.br
-DTSTAMP:20261123T104508Z
-DTSTART;TZID=America/Sao_Paulo:20261107T080000
-DURATION:PT1H30M
-SUMMARY:Consagração — Obreiros
-LOCATION:Rua da Matriz\, 95 - Botafogo\, Rio de Janeiro - RJ\, 22260-100
-URL:https://invbotafogo.com.br/
-END:VEVENT
-BEGIN:VEVENT
 UID:semanal-3-1930@invbotafogo.com.br
-RECURRENCE-ID;TZID=America/Sao_Paulo:20261111T193000
-DTSTAMP:20261123T104508Z
-DTSTART;TZID=America/Sao_Paulo:20261111T193000
+RECURRENCE-ID;TZID=America/Sao_Paulo:20261209T193000
+DTSTAMP:20261202T012201Z
+DTSTART;TZID=America/Sao_Paulo:20261209T193000
 DURATION:PT2H
 SUMMARY:Culto — Noite de Adoração
 LOCATION:Rua da Matriz\, 95 - Botafogo\, Rio de Janeiro - RJ\, 22260-100
@@ -118,48 +118,29 @@ URL:https://invbotafogo.com.br/
 END:VEVENT
 BEGIN:VEVENT
 UID:semanal-3-1930@invbotafogo.com.br
-RECURRENCE-ID;TZID=America/Sao_Paulo:20261125T193000
-DTSTAMP:20261123T104508Z
-DTSTART;TZID=America/Sao_Paulo:20261125T193000
+RECURRENCE-ID;TZID=America/Sao_Paulo:20261230T193000
+DTSTAMP:20261202T012201Z
+DTSTART;TZID=America/Sao_Paulo:20261230T193000
 DURATION:PT2H
 SUMMARY:Culto — Culto de Oração
 LOCATION:Rua da Matriz\, 95 - Botafogo\, Rio de Janeiro - RJ\, 22260-100
 URL:https://invbotafogo.com.br/
 END:VEVENT
 BEGIN:VEVENT
-UID:mensal-20261127T1945-encontro-de-casados@invbotafogo.com.br
-DTSTAMP:20261123T104508Z
-DTSTART;TZID=America/Sao_Paulo:20261127T194500
+UID:mensal-20261231T2100-mini-vigilia@invbotafogo.com.br
+DTSTAMP:20261202T012201Z
+DTSTART;TZID=America/Sao_Paulo:20261231T210000
 DURATION:PT1H30M
-SUMMARY:Encontro de Casados — Último Encontro de Casados do Ano
+SUMMARY:Mini-vigília — Confraternização Após a Mini-vigília
 LOCATION:Rua da Matriz\, 95 - Botafogo\, Rio de Janeiro - RJ\, 22260-100
 URL:https://invbotafogo.com.br/
 END:VEVENT
 BEGIN:VEVENT
-UID:mensal-20261128T1200-confraternizacao@invbotafogo.com.br
-DTSTAMP:20261123T104508Z
-DTSTART;TZID=America/Sao_Paulo:20261128T120000
+UID:mensal-20261231T0015-mini-vigilia@invbotafogo.com.br
+DTSTAMP:20261202T012201Z
+DTSTART;TZID=America/Sao_Paulo:20261231T001500
 DURATION:PT1H30M
-SUMMARY:Confraternização — Churrasco da Família Nova Vida
-LOCATION:Rua da Matriz\, 95 - Botafogo\, Rio de Janeiro - RJ\, 22260-100
-URL:https://invbotafogo.com.br/
-END:VEVENT
-BEGIN:VEVENT
-UID:mensal-20261130T1900-encontro-de-mulheres-restauradas@invbotafogo.com.b
- r
-DTSTAMP:20261123T104508Z
-DTSTART;TZID=America/Sao_Paulo:20261130T190000
-DURATION:PT1H30M
-SUMMARY:Encontro de Mulheres Restauradas — Última Reunião do Ano
-LOCATION:Rua da Matriz\, 95 - Botafogo\, Rio de Janeiro - RJ\, 22260-100
-URL:https://invbotafogo.com.br/
-END:VEVENT
-BEGIN:VEVENT
-UID:mensal-20261130T1900-encontro-de-guerreiros@invbotafogo.com.br
-DTSTAMP:20261123T104508Z
-DTSTART;TZID=America/Sao_Paulo:20261130T190000
-DURATION:PT1H30M
-SUMMARY:Encontro de Guerreiros — Última Reunião do Ano
+SUMMARY:Mini-vigília — Confraternização Após a Mini-vigília
 LOCATION:Rua da Matriz\, 95 - Botafogo\, Rio de Janeiro - RJ\, 22260-100
 URL:https://invbotafogo.com.br/
 END:VEVENT
