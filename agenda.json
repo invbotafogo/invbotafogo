@@ -1,20 +1,13 @@
 {
-  "rotulo": "Novembro de 2026",
+  "rotulo": "Dezembro de 2026",
   "semanas": [
     {
       "rotulo": "Semana 1",
-      "intervalo": "1 a 7 de novembro",
+      "intervalo": "1 a 5 de dezembro",
       "eventos": [
         {
-          "dia": "DOM",
-          "data": "01/11",
-          "titulo": "Culto",
-          "horario": "10h e 19h",
-          "nota": "Ceia do Senhor"
-        },
-        {
           "dia": "SÁB",
-          "data": "07/11",
+          "data": "05/12",
           "titulo": "Consagração",
           "horario": "8h",
           "nota": "Obreiros"
@@ -23,11 +16,18 @@
     },
     {
       "rotulo": "Semana 2",
-      "intervalo": "8 a 14 de novembro",
+      "intervalo": "6 a 12 de dezembro",
       "eventos": [
         {
+          "dia": "DOM",
+          "data": "06/12",
+          "titulo": "Culto",
+          "horario": "10h e 19h",
+          "nota": "Ceia do Senhor"
+        },
+        {
           "dia": "QUA",
-          "data": "11/11",
+          "data": "09/12",
           "titulo": "Culto",
           "horario": "19h30",
           "nota": "Noite de Adoração"
@@ -36,61 +36,39 @@
     },
     {
       "rotulo": "Semana 3",
-      "intervalo": "15 a 21 de novembro",
+      "intervalo": "13 a 19 de dezembro",
       "eventos": []
     },
     {
       "rotulo": "Semana 4",
-      "intervalo": "22 a 28 de novembro",
+      "intervalo": "20 a 26 de dezembro",
+      "eventos": []
+    },
+    {
+      "rotulo": "Semana 5",
+      "intervalo": "27 a 31 de dezembro",
       "eventos": [
         {
           "dia": "QUA",
-          "data": "25/11",
+          "data": "30/12",
           "titulo": "Culto",
           "horario": "19h30",
           "nota": "Culto de Oração"
         },
         {
-          "dia": "SEX",
-          "data": "27/11",
-          "titulo": "Encontro de Casados",
-          "horario": "19h45",
-          "nota": "Último Encontro de Casados do Ano"
-        },
-        {
-          "dia": "SÁB",
-          "data": "28/11",
-          "titulo": "Confraternização",
-          "horario": "12h",
-          "nota": "Churrasco da Família Nova Vida"
-        }
-      ]
-    },
-    {
-      "rotulo": "Semana 5",
-      "intervalo": "29 a 30 de novembro",
-      "eventos": [
-        {
-          "dia": "SEG",
-          "data": "30/11",
-          "titulo": "Encontro de Mulheres Restauradas",
-          "horario": "19h",
-          "nota": "Última Reunião do Ano"
-        },
-        {
-          "dia": "SEG",
-          "data": "30/11",
-          "titulo": "Encontro de Guerreiros",
-          "horario": "19h",
-          "nota": "Última Reunião do Ano"
+          "dia": "QUI",
+          "data": "31/12",
+          "titulo": "Mini-vigília",
+          "horario": "21h às 0h15",
+          "nota": "Confraternização Após a Mini-vigília"
         }
       ]
     }
   ],
-  "atualizadoEm": "2026-11-01T12:44:26+00:00",
+  "atualizadoEm": "2026-12-02T01:21:37+00:00",
   "fonte": {
     "planilha": "1_fXS_OxpG3bQk-CO-d8uNVAvblU-KbEsXTaJDH_S8wU",
-    "aba": "Novembro",
+    "aba": "Dezembro",
     "coluna": "F"
   }
 }
