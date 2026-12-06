@@ -1,13 +1,57 @@
 {
   "kind": "youtube#searchListResponse",
-  "etag": "irxXrBiZvIh51Tf_50RH-sKq-6o",
+  "etag": "AtY1BbP2eHIIBqG-aKIySepEe6M",
   "nextPageToken": "CDIQAA",
   "regionCode": "US",
   "pageInfo": {
-    "totalResults": 413,
+    "totalResults": 415,
     "resultsPerPage": 50
   },
   "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "WOJhoVtWEkjKKIrO9mpX9MojWsA",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "0FwXlIM9UsE"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-06T15:30:23Z",
+        "channelId": "UCLuWhw8fYakYDzM9SlNXVKg",
+        "title": "O Perigo da Religiosidade sem Relacionamento com Deus - Pr. Marcio Soares",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/0FwXlIM9UsE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/0FwXlIM9UsE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/0FwXlIM9UsE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/0FwXlIM9UsE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/0FwXlIM9UsE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "IGREJA NOVA VIDA DE BOTAFOGO",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-06T15:30:23Z"
+      }
+    },
     {
       "kind": "youtube#searchResult",
       "etag": "Onm5QY1d3uOS6NQdvEBgAPEk6MM",
@@ -94,50 +138,6 @@
         "channelTitle": "IGREJA NOVA VIDA DE BOTAFOGO",
         "liveBroadcastContent": "none",
         "publishTime": "2026-11-30T01:39:39Z"
-      }
-    },
-    {
-      "kind": "youtube#searchResult",
-      "etag": "UIla1Sl7t0-dD1prS6FpzZRV1ac",
-      "id": {
-        "kind": "youtube#video",
-        "videoId": "mQf_CLuZQ0U"
-      },
-      "snippet": {
-        "publishedAt": "2026-11-29T16:03:28Z",
-        "channelId": "UCLuWhw8fYakYDzM9SlNXVKg",
-        "title": "Adoração Sem Máscaras: Do Ritual à Entrega Total - Pr. Marcio Soares",
-        "description": "",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/mQf_CLuZQ0U/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/mQf_CLuZQ0U/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/mQf_CLuZQ0U/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/mQf_CLuZQ0U/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/mQf_CLuZQ0U/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "IGREJA NOVA VIDA DE BOTAFOGO",
-        "liveBroadcastContent": "none",
-        "publishTime": "2026-11-29T16:03:28Z"
       }
     }
   ]
