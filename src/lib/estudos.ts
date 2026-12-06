@@ -132,7 +132,7 @@ export const TEMAS_EBD: Tema[] = [
       { titulo: '12. Zacarias Agradece pelo Filho', imagem: `${IMG_OR}/12.webp`, imagemClasse: 'video-thumb', pdf: `${PDF}/ORACAO_Aula12.pdf` },
       { titulo: '13. Maria, uma Oração de Louvor', imagem: `${IMG_OR}/13.webp`, imagemClasse: 'video-thumb', pdf: `${PDF}/ORACAO_Aula13.pdf` },
       { titulo: '14. Paulo, de Joelhos em Favor dos Crentes', imagem: `${IMG_OR}/14.webp`, imagemClasse: 'video-thumb', pdf: `${PDF}/ORACAO_Aula14.pdf` },
-      // { titulo: 'Aula 15', imagem: `${IMG_OR}/15.webp`, imagemClasse: 'video-thumb', pdf: `${PDF}/ORACAO_Aula15.pdf` },
+      { titulo: '15. Jesus Ora Pelos Discípulos', imagem: `${IMG_OR}/15.webp`, imagemClasse: 'video-thumb', pdf: `${PDF}/ORACAO_Aula15.pdf` },
       // { titulo: 'Aula 16', imagem: `${IMG_OR}/16.webp`, imagemClasse: 'video-thumb', pdf: `${PDF}/ORACAO_Aula16.pdf` },
     ],
   },
