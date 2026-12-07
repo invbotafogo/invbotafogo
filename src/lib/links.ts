@@ -49,6 +49,12 @@ export const LINKS_DA_BIO: LinkDaBio[] = [
     mostraAoVivo: true,
   },
   {
+    titulo: 'Louvores no Spotify',
+    detalhe: 'A playlist com o que cantamos nos cultos',
+    icone: 'fa-brands fa-spotify',
+    destino: REDES.spotify,
+  },
+  {
     titulo: 'Como chegar',
     detalhe: 'Rua da Matriz, 95 – Botafogo',
     icone: 'fa-solid fa-location-dot',
@@ -65,12 +71,6 @@ export const LINKS_DA_BIO: LinkDaBio[] = [
     detalhe: 'Aulas da EBD e das capacitações',
     icone: 'fa-solid fa-book-open',
     destino: '/estudos',
-  },
-  {
-    titulo: 'Louvores no Spotify',
-    detalhe: 'A playlist com o que cantamos nos cultos',
-    icone: 'fa-brands fa-spotify',
-    destino: REDES.spotify,
   },
   {
     titulo: 'Doar',
