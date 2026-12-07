@@ -55,6 +55,12 @@ export const LINKS_DA_BIO: LinkDaBio[] = [
     destino: ROTA_NO_MAPA,
   },
   {
+    titulo: 'Louvores no Spotify',
+    detalhe: 'A playlist com o que cantamos nos cultos',
+    icone: 'fa-brands fa-spotify',
+    destino: REDES.spotify,
+  },
+  {
     titulo: 'Pedir oração',
     detalhe: 'A gente ora por você',
     icone: 'fa-solid fa-hands-praying',
@@ -65,12 +71,6 @@ export const LINKS_DA_BIO: LinkDaBio[] = [
     detalhe: 'Aulas da EBD e das capacitações',
     icone: 'fa-solid fa-book-open',
     destino: '/estudos',
-  },
-  {
-    titulo: 'Louvores no Spotify',
-    detalhe: 'A playlist com o que cantamos nos cultos',
-    icone: 'fa-brands fa-spotify',
-    destino: REDES.spotify,
   },
   {
     titulo: 'Doar',
