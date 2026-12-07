@@ -67,6 +67,12 @@ export const LINKS_DA_BIO: LinkDaBio[] = [
     destino: '/estudos',
   },
   {
+    titulo: 'Louvores no Spotify',
+    detalhe: 'A playlist com o que cantamos nos cultos',
+    icone: 'fa-brands fa-spotify',
+    destino: REDES.spotify,
+  },
+  {
     titulo: 'Doar',
     detalhe: 'Pix e dados bancários',
     icone: 'fa-solid fa-hand-holding-heart',
