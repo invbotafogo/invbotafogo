@@ -120,7 +120,7 @@ export function EdCalendar() {
   const [semanaSelecionada, setSemanaSelecionada] = useState<number | null>(null);
   const proximo = useMemo(() => proximoEncontro(), []);
 
-  /* Eventos extras do mês: vêm da planilha. A programação semanal acima é fixa. */
+  /* Eventos extras do mês: vêm do admin da Agenda INVB. A programação semanal acima é fixa. */
   const {
     programacao: programacaoMensal,
     carregando: agendaCarregando,
@@ -128,9 +128,8 @@ export function EdCalendar() {
   } = useProgramacaoMensal();
 
   /*
-   * A sincronização é mensal. Se a do dia 1 falhar, o agenda.json do mês
-   * passado continua sendo servido — válido, porém do mês errado. Melhor dizer
-   * que não sincronizou do que exibir setembro com os eventos de agosto.
+   * Trava: se a agenda vier de outro mês, melhor dizer que não sincronizou do
+   * que exibir setembro com os eventos de agosto.
    */
   const agendaDeOutroMes =
     !agendaCarregando &&

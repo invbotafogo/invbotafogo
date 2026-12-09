@@ -1,13 +1,12 @@
 import { defineConfig, loadEnv, type Plugin } from 'vite';
 import react from '@vitejs/plugin-react';
 import { createHash } from 'node:crypto';
-import { copyFileSync, readFileSync } from 'node:fs';
+import { copyFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { IGREJA } from './src/lib/constants.ts';
 import {
-  AGENDA_JSON_URL,
   PROGRAMACAO_SEMANAL,
-  parseProgramacaoMensal,
+  fetchProgramacaoMensal,
   type ProgramacaoMensal,
 } from './src/lib/programacao.ts';
 import { CALENDARIO_ICS, gerarCalendarioIcs } from './src/lib/calendarioIcs.ts';
@@ -32,23 +31,12 @@ function spaFallback() {
 }
 
 /**
- * Agenda do mês para o calendário. No deploy ela vem do arquivo indicado em
- * AGENDA_JSON_LOCAL, tirado da branch `data` com git (ver deploy.yml); sem
- * ele, do mesmo endereço que o site usa. Nula se nenhum dos dois der certo.
+ * Agenda do mês para o calendário: a mesma leitura que o site faz no navegador
+ * (banco da Agenda INVB, só o que está marcado "Site" no admin). Nula se falhar.
  */
 async function lerAgendaDoMes(): Promise<ProgramacaoMensal | null> {
-  const arquivo = process.env.AGENDA_JSON_LOCAL;
-  if (arquivo) {
-    try {
-      const agenda = parseProgramacaoMensal(JSON.parse(readFileSync(arquivo, 'utf8')));
-      if (agenda) return agenda;
-    } catch {
-      /* Arquivo ausente ou vazio: tenta pela internet. */
-    }
-  }
   try {
-    const resposta = await fetch(AGENDA_JSON_URL, { signal: AbortSignal.timeout(10_000) });
-    return resposta.ok ? parseProgramacaoMensal(await resposta.json()) : null;
+    return await fetchProgramacaoMensal(AbortSignal.timeout(10_000));
   } catch {
     return null;
   }

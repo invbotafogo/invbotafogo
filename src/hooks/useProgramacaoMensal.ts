@@ -12,7 +12,7 @@ export interface EstadoProgramacao {
 }
 
 /**
- * Programação mensal vinda da planilha (agenda.json na branch `data`).
+ * Programação mensal vinda do banco da Agenda INVB (marcada no admin da agenda).
  *
  * Devolve também `carregando` e `erro` porque um calendário vazio tem dois
  * motivos bem diferentes — o mês não tem evento extra, ou a agenda não chegou.

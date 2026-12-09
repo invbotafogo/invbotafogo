@@ -8,7 +8,7 @@
  * mostra:
  *   - a programação semanal fixa (PROGRAMACAO_SEMANAL), como eventos que se
  *     repetem toda semana;
- *   - a agenda do mês (agenda.json, da planilha). Um evento da planilha no
+ *   - a agenda do mês (do admin da Agenda INVB). Um evento da agenda no
  *     mesmo dia e horário de um encontro fixo — o culto de domingo com a Ceia,
  *     por exemplo — vira aquele encontro com o nome do dia, e não um segundo
  *     evento por cima dele.
@@ -49,7 +49,7 @@ const DIA_ICS = ['SU', 'MO', 'TU', 'WE', 'TH', 'FR', 'SA'];
 
 interface Dados {
   semanal: DiaSemanal[];
-  /** Agenda do mês. Nula quando o agenda.json não pôde ser lido. */
+  /** Agenda do mês. Nula quando a agenda não pôde ser lida. */
   mensal: ProgramacaoMensal | null;
   nome: string;
   endereco: string;
@@ -130,7 +130,7 @@ function dobrar(linha: string): string {
 }
 
 /**
- * Horário escrito na planilha → início e, se houver, fim, em minutos.
+ * Horário escrito na agenda → início e, se houver, fim, em minutos.
  *   "8h" → [{ 480 }]          "19h30" → [{ 1170 }]
  *   "10h e 19h" → [{ 600 }, { 1140 }]   (dois encontros)
  *   "9h às 12h" → [{ 540, fim: 720 }]   (um encontro, das 9h às 12h)
@@ -222,7 +222,7 @@ export function gerarCalendarioIcs({ semanal, mensal, nome, endereco, site, agor
     }
   }
 
-  /* ---- Agenda do mês (planilha). ---- */
+  /* ---- Agenda do mês (admin da Agenda INVB). ---- */
   const referencia = mensal ? mesDoRotulo(mensal.rotulo) : null;
   const substituidos = new Set<string>();
 

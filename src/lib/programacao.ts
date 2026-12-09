@@ -69,15 +69,13 @@ export interface ProgramacaoMensal {
 }
 
 /**
- * Endereço do agenda.json publicado pelo workflow atualizar-agenda.yml na
- * branch `data`, a partir da planilha do Google Sheets.
- *
- * Quem decide o que entra aqui é a coluna de controle da planilha: só as
- * linhas marcadas com X viram eventos. A configuração da planilha (id, aba,
- * coluna) fica em scripts/importar_agenda_do_sheets.py — num lugar só.
+ * Os eventos extras do mês vêm do banco da Agenda INVB (agenda.invbotafogo.com.br),
+ * o mesmo Supabase do admin da agenda. Só entram as programações marcadas com a
+ * caixinha "Site" no admin. A leitura é pública (a proteção está no banco, RLS);
+ * a chave abaixo é a publicável, feita para ficar no navegador.
  */
-export const AGENDA_JSON_URL =
-  'https://raw.githubusercontent.com/invbotafogo/invbotafogo/refs/heads/data/agenda.json';
+const AGENDA_SUPABASE_URL = 'https://qopuyiumxzaezewdgdxc.supabase.co';
+const AGENDA_SUPABASE_CHAVE = 'sb_publishable_1hG7-6fhjyGMXqib8UhkBw_msDH_JBJ';
 
 export const MESES_PT = [
   'janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho',
@@ -96,10 +94,9 @@ export function mesDoRotulo(rotulo: string): { mes: number; ano: number } | null
 /**
  * A agenda publicada é mesmo a do mês em que estamos?
  *
- * A sincronização acontece uma vez por mês, no dia 1. Se ela falhar, o
- * agenda.json do mês anterior continua no ar — JSON válido, mês errado. Sem
- * esta verificação o site mostraria a agenda de agosto durante setembro
- * inteiro, sem nenhum sinal de que algo deu errado.
+ * A agenda é montada para o mês corrente, mas a checagem continua como trava:
+ * se um dia ela vier de outro mês, o site avisa em vez de mostrar eventos
+ * do mês errado como se fossem deste.
  */
 export function ehDoMesCorrente(rotulo: string, agora: Date): boolean {
   const referencia = mesDoRotulo(rotulo);
@@ -110,54 +107,128 @@ export function ehDoMesCorrente(rotulo: string, agora: Date): boolean {
   );
 }
 
-function ehEventoMensal(valor: unknown): valor is EventoMensal {
-  const e = valor as EventoMensal;
-  return !!e && typeof e.dia === 'string' && typeof e.data === 'string'
-    && typeof e.titulo === 'string';
+/** Linha da tabela agenda_eventos, como o banco devolve. */
+export interface LinhaAgenda {
+  data: string; // 'AAAA-MM-DD'
+  ordem: number;
+  programacao: string | null;
+  horario: string | null;
+  descricao: string | null;
+  observacao: string | null;
 }
 
-/** Valida o JSON da branch `data` antes de deixá-lo chegar na tela. */
-export function parseProgramacaoMensal(dados: unknown): ProgramacaoMensal | null {
-  const bruto = dados as ProgramacaoMensal;
-  if (!bruto || typeof bruto.rotulo !== 'string' || !Array.isArray(bruto.semanas)) {
-    return null;
+const MINUSCULAS = new Set(['de', 'da', 'do', 'das', 'dos', 'e', 'em', 'no', 'na', 'nos', 'nas',
+  'a', 'o', 'as', 'os', 'com', 'para', 'por', 'ao', 'à', 'pela', 'pelas', 'pelo', 'pelos']);
+const SIGLAS = new Set(['EBD', 'INVB']);
+const DIAS_ABREV = ['DOM', 'SEG', 'TER', 'QUA', 'QUI', 'SEX', 'SÁB'];
+
+/** O título vem em CAIXA ALTA no banco; o site escreve normal ("CULTO DE ORAÇÃO" → "Culto de Oração"). */
+export function textoAmigavel(texto: string): string {
+  if (!texto || texto !== texto.toUpperCase()) return texto;
+  return texto.split(/\s+/).map((p, i) => {
+    if (SIGLAS.has(p.replace(/[^\p{L}]/gu, ''))) return p;
+    const base = p.toLocaleLowerCase('pt-BR');
+    if (i > 0 && MINUSCULAS.has(base)) return base;
+    return base.replace(/^(\(?)(\p{L})/u, (_, a: string, l: string) => a + l.toLocaleUpperCase('pt-BR'));
+  }).join(' ');
+}
+
+/**
+ * Semanas de domingo a sábado, como o calendário do site já fazia. Uma sobra curta no
+ * começo do mês (menos de 4 dias) entra na primeira semana cheia.
+ */
+function cortesDoMes(ano: number, mes: number): [number, number][] {
+  const ultimo = new Date(Date.UTC(ano, mes + 1, 0)).getUTCDate();
+  const cortes: [number, number][] = [];
+  for (let inicio = 1; inicio <= ultimo;) {
+    const dow = new Date(Date.UTC(ano, mes, inicio)).getUTCDay();
+    const fim = Math.min(inicio + (6 - dow), ultimo);
+    cortes.push([inicio, fim]);
+    inicio = fim + 1;
   }
-
-  const semanas = bruto.semanas
-    .filter((s) => s && typeof s.rotulo === 'string' && typeof s.intervalo === 'string')
-    .map((s) => ({
-      rotulo: s.rotulo,
-      intervalo: s.intervalo,
-      eventos: Array.isArray(s.eventos) ? s.eventos.filter(ehEventoMensal) : [],
-    }));
-
-  return semanas.length ? { rotulo: bruto.rotulo, semanas } : null;
+  if (cortes.length > 1 && cortes[0][1] - cortes[0][0] + 1 < 4) {
+    cortes[1][0] = cortes[0][0];
+    cortes.shift();
+  }
+  return cortes;
 }
 
+/**
+ * Monta a programação do mês (`mes` de 0 a 11) a partir das linhas marcadas no banco.
+ * Num dia só com rótulo (feriado), o rótulo vira o título.
+ */
+export function montarProgramacaoMensal(linhas: LinhaAgenda[], ano: number, mes: number): ProgramacaoMensal {
+  const eventos = [...linhas]
+    .sort((a, b) => a.data.localeCompare(b.data) || a.ordem - b.ordem)
+    .map((l) => {
+      const dia = Number(l.data.slice(8, 10));
+      const titulo = textoAmigavel(l.programacao || l.descricao || '');
+      const notas = l.programacao ? [l.descricao, l.observacao] : [l.observacao];
+      const nota = notas.filter(Boolean).join(' — ');
+      const evento: EventoMensal = {
+        dia: DIAS_ABREV[new Date(Date.UTC(ano, mes, dia)).getUTCDay()],
+        data: `${l.data.slice(8, 10)}/${l.data.slice(5, 7)}`,
+        titulo,
+      };
+      if (l.horario) evento.horario = l.horario;
+      if (nota) evento.nota = nota;
+      return { dia, evento };
+    })
+    .filter((e) => e.evento.titulo);
+
+  const nomeMes = MESES_PT[mes];
+  return {
+    rotulo: `${nomeMes.charAt(0).toUpperCase()}${nomeMes.slice(1)} de ${ano}`,
+    semanas: cortesDoMes(ano, mes).map(([ini, fim], i) => ({
+      rotulo: `Semana ${i + 1}`,
+      intervalo: `${ini} a ${fim} de ${nomeMes}`,
+      eventos: eventos.filter((e) => e.dia >= ini && e.dia <= fim).map((e) => e.evento),
+    })),
+  };
+}
+
+/** Programação do mês corrente (fuso de Brasília), lida na hora do banco da agenda. */
 export async function fetchProgramacaoMensal(signal?: AbortSignal): Promise<ProgramacaoMensal> {
-  const resposta = await fetch(AGENDA_JSON_URL, { signal });
-  if (!resposta.ok) throw new Error(`agenda.json: HTTP ${resposta.status}`);
+  const agora = new Date(new Date().toLocaleString('en-US', { timeZone: 'America/Sao_Paulo' }));
+  const ano = agora.getFullYear();
+  const mes = agora.getMonth();
+  const doisDig = (n: number) => String(n).padStart(2, '0');
+  const inicio = `${ano}-${doisDig(mes + 1)}-01`;
+  const fim = mes === 11 ? `${ano + 1}-01-01` : `${ano}-${doisDig(mes + 2)}-01`;
 
-  const programacao = parseProgramacaoMensal(await resposta.json());
-  if (!programacao) throw new Error('agenda.json veio em formato inesperado');
+  const params = new URLSearchParams({
+    select: 'data,ordem,programacao,horario,descricao,observacao',
+    site_oficial: 'is.true',
+    order: 'data.asc,ordem.asc',
+  });
+  params.append('data', `gte.${inicio}`);
+  params.append('data', `lt.${fim}`);
 
-  return programacao;
+  const resposta = await fetch(`${AGENDA_SUPABASE_URL}/rest/v1/agenda_eventos?${params}`, {
+    signal,
+    headers: { apikey: AGENDA_SUPABASE_CHAVE },
+  });
+  if (!resposta.ok) throw new Error(`agenda: HTTP ${resposta.status}`);
+
+  const linhas = (await resposta.json()) as LinhaAgenda[];
+  if (!Array.isArray(linhas)) throw new Error('agenda veio em formato inesperado');
+  return montarProgramacaoMensal(linhas, ano, mes);
 }
 
 /**
  * Reserva vazia, de propósito.
  *
  * Não existe mais cadastro manual de evento aqui: os eventos extras do mês
- * vêm da planilha (agenda.json na branch `data`). Deixar dados escritos à mão
+ * vêm do banco da Agenda INVB (marcados no admin). Deixar dados escritos à mão
  * neste arquivo esconderia uma integração quebrada — o site mostraria o mês
  * antigo como se estivesse tudo certo.
  *
- * É isto que aparece enquanto o agenda.json carrega e se ele não vier: nada,
+ * É isto que aparece enquanto a agenda carrega e se ela não vier: nada,
  * e o calendário diz o motivo.
  *
  * A programação SEMANAL (EBD, Culto e Novos Convertidos no domingo, Culto na
  * quarta e Culto de Oração na quinta) continua fixa no código, em
- * PROGRAMACAO_SEMANAL, lá em cima — essa não passa pela planilha.
+ * PROGRAMACAO_SEMANAL, lá em cima — essa não passa pelo admin.
  */
 export const PROGRAMACAO_MENSAL: ProgramacaoMensal = {
   rotulo: '',
