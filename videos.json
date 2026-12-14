@@ -1,13 +1,101 @@
 {
   "kind": "youtube#searchListResponse",
-  "etag": "Lzi8xwdG8XnqomIYrmqRkLJPtUc",
+  "etag": "EkBDInxbjEJQGZu_Xib487IryZo",
   "nextPageToken": "CDIQAA",
   "regionCode": "US",
   "pageInfo": {
-    "totalResults": 420,
+    "totalResults": 424,
     "resultsPerPage": 50
   },
   "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "wo2tmUOdLwVQFiEWSGbSRvlb2RU",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "vxekqPwEnUI"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-14T02:33:24Z",
+        "channelId": "UCLuWhw8fYakYDzM9SlNXVKg",
+        "title": "A Boca Fala do Que o Coração Está Cheio - Pr. Luiz Carlos",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/vxekqPwEnUI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/vxekqPwEnUI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/vxekqPwEnUI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/vxekqPwEnUI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/vxekqPwEnUI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "IGREJA NOVA VIDA DE BOTAFOGO",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-14T02:33:24Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "BHtd5L6EN3i9uDTJX76GTiulg58",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "ukR3wV6F8Iw"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-13T15:19:13Z",
+        "channelId": "UCLuWhw8fYakYDzM9SlNXVKg",
+        "title": "Vencendo o Abatimento - Pr. Marcio Soares",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ukR3wV6F8Iw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ukR3wV6F8Iw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ukR3wV6F8Iw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/ukR3wV6F8Iw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/ukR3wV6F8Iw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "IGREJA NOVA VIDA DE BOTAFOGO",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-13T15:19:13Z"
+      }
+    },
     {
       "kind": "youtube#searchResult",
       "etag": "F_1Etn50tVBqIjdQ8xQ_rCM4ifY",
@@ -50,94 +138,6 @@
         "channelTitle": "IGREJA NOVA VIDA DE BOTAFOGO",
         "liveBroadcastContent": "none",
         "publishTime": "2026-12-07T01:11:17Z"
-      }
-    },
-    {
-      "kind": "youtube#searchResult",
-      "etag": "WOJhoVtWEkjKKIrO9mpX9MojWsA",
-      "id": {
-        "kind": "youtube#video",
-        "videoId": "0FwXlIM9UsE"
-      },
-      "snippet": {
-        "publishedAt": "2026-12-06T15:30:23Z",
-        "channelId": "UCLuWhw8fYakYDzM9SlNXVKg",
-        "title": "O Perigo da Religiosidade sem Relacionamento com Deus - Pr. Marcio Soares",
-        "description": "",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/0FwXlIM9UsE/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/0FwXlIM9UsE/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/0FwXlIM9UsE/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/0FwXlIM9UsE/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/0FwXlIM9UsE/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "IGREJA NOVA VIDA DE BOTAFOGO",
-        "liveBroadcastContent": "none",
-        "publishTime": "2026-12-06T15:30:23Z"
-      }
-    },
-    {
-      "kind": "youtube#searchResult",
-      "etag": "A9wbVrURXSjEB7B6DYtrnJ2i28M",
-      "id": {
-        "kind": "youtube#video",
-        "videoId": "_oal1fbfg-U"
-      },
-      "snippet": {
-        "publishedAt": "2026-12-03T13:58:35Z",
-        "channelId": "UCLuWhw8fYakYDzM9SlNXVKg",
-        "title": "Recomece Quantas Vezes Forem Necessárias - Pra. Daniela Neves",
-        "description": "",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/_oal1fbfg-U/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/_oal1fbfg-U/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/_oal1fbfg-U/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/_oal1fbfg-U/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/_oal1fbfg-U/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "IGREJA NOVA VIDA DE BOTAFOGO",
-        "liveBroadcastContent": "none",
-        "publishTime": "2026-12-03T13:58:35Z"
       }
     }
   ]
