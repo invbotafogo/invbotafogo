@@ -1,6 +1,6 @@
 {
   "kind": "youtube#searchListResponse",
-  "etag": "N2eImPVfbAKPDNwJGOBblnRe6gE",
+  "etag": "LObI8LB-IJao5vOkDhdLw1RphxY",
   "nextPageToken": "CDIQAA",
   "regionCode": "US",
   "pageInfo": {
@@ -10,7 +10,51 @@
   "items": [
     {
       "kind": "youtube#searchResult",
-      "etag": "Skn-h3UNZjKxi18hHAfjMPd-AMg",
+      "etag": "vcIwn0tEC2Jipyipvc-QLESj7rE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "M-SpZTn6vQ0"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-17T16:13:46Z",
+        "channelId": "UCLuWhw8fYakYDzM9SlNXVKg",
+        "title": "Inabaláveis na Guerra: Os 3 Pilares da Maturidade Cristã - Pr. Marcio Soares",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/M-SpZTn6vQ0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/M-SpZTn6vQ0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/M-SpZTn6vQ0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/M-SpZTn6vQ0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/M-SpZTn6vQ0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "IGREJA NOVA VIDA DE BOTAFOGO",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-17T16:13:46Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "PGSlo-mfEUdumdLcMbY8O8tpjA8",
       "id": {
         "kind": "youtube#video",
         "videoId": "vxekqPwEnUI"
@@ -94,50 +138,6 @@
         "channelTitle": "IGREJA NOVA VIDA DE BOTAFOGO",
         "liveBroadcastContent": "none",
         "publishTime": "2026-12-13T15:19:13Z"
-      }
-    },
-    {
-      "kind": "youtube#searchResult",
-      "etag": "F_1Etn50tVBqIjdQ8xQ_rCM4ifY",
-      "id": {
-        "kind": "youtube#video",
-        "videoId": "8obTuJ0BJ0g"
-      },
-      "snippet": {
-        "publishedAt": "2026-12-07T01:11:17Z",
-        "channelId": "UCLuWhw8fYakYDzM9SlNXVKg",
-        "title": "Quem é Jesus? O Salvador Prometido - Pr. Luiz Carlos",
-        "description": "",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/8obTuJ0BJ0g/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/8obTuJ0BJ0g/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/8obTuJ0BJ0g/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/8obTuJ0BJ0g/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/8obTuJ0BJ0g/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "IGREJA NOVA VIDA DE BOTAFOGO",
-        "liveBroadcastContent": "none",
-        "publishTime": "2026-12-07T01:11:17Z"
       }
     }
   ]
