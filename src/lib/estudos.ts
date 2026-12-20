@@ -134,6 +134,7 @@ export const TEMAS_EBD: Tema[] = [
       { titulo: '14. Paulo, de Joelhos em Favor dos Crentes', imagem: `${IMG_OR}/14.webp`, imagemClasse: 'video-thumb', pdf: `${PDF}/ORACAO_Aula14.pdf` },
       { titulo: '15. Jesus Ora Pelos Discípulos', imagem: `${IMG_OR}/15.webp`, imagemClasse: 'video-thumb', pdf: `${PDF}/ORACAO_Aula15.pdf` },
       { titulo: '16. Jesus e Suas Últimas Orações', imagem: `${IMG_OR}/16.webp`, imagemClasse: 'video-thumb', pdf: `${PDF}/ORACAO_Aula16.pdf` },
+      { titulo: '17. E Você É Uma Pessoa de Oração?', imagem: `${IMG_OR}/17.webp`, imagemClasse: 'video-thumb', pdf: `${PDF}/ORACAO_Aula17.pdf` },
     ],
   },
   {
