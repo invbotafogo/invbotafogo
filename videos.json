@@ -1,13 +1,57 @@
 {
   "kind": "youtube#searchListResponse",
-  "etag": "RWkkFrCOxsDYzpIxe2fFSTQ6XBQ",
+  "etag": "0Z7hJzBh8XYf7k02imKIZOGM4ag",
   "nextPageToken": "CDIQAA",
   "regionCode": "US",
   "pageInfo": {
-    "totalResults": 430,
+    "totalResults": 431,
     "resultsPerPage": 50
   },
   "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "ZXdJLqB9jn0nfWLiuIvwuA7PhLQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "8BVAFTGJ-rQ"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-23T03:11:29Z",
+        "channelId": "UCLuWhw8fYakYDzM9SlNXVKg",
+        "title": "A Fé Determina o Jeito de Deus Agir - Pr. Luiz Carlos",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/8BVAFTGJ-rQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/8BVAFTGJ-rQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/8BVAFTGJ-rQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/8BVAFTGJ-rQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/8BVAFTGJ-rQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "IGREJA NOVA VIDA DE BOTAFOGO",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-23T03:11:29Z"
+      }
+    },
     {
       "kind": "youtube#searchResult",
       "etag": "0YVUupNYrvsTsqXzibXYA6fa1As",
@@ -94,50 +138,6 @@
         "channelTitle": "IGREJA NOVA VIDA DE BOTAFOGO",
         "liveBroadcastContent": "none",
         "publishTime": "2026-12-14T02:33:24Z"
-      }
-    },
-    {
-      "kind": "youtube#searchResult",
-      "etag": "JN5sufjfQRQfeVg2NSCTV2Zqq9g",
-      "id": {
-        "kind": "youtube#video",
-        "videoId": "ukR3wV6F8Iw"
-      },
-      "snippet": {
-        "publishedAt": "2026-12-13T15:19:13Z",
-        "channelId": "UCLuWhw8fYakYDzM9SlNXVKg",
-        "title": "Vencendo o Abatimento - Pr. Marcio Soares",
-        "description": "",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/ukR3wV6F8Iw/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/ukR3wV6F8Iw/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/ukR3wV6F8Iw/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/ukR3wV6F8Iw/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/ukR3wV6F8Iw/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "IGREJA NOVA VIDA DE BOTAFOGO",
-        "liveBroadcastContent": "none",
-        "publishTime": "2026-12-13T15:19:13Z"
       }
     }
   ]
