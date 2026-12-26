@@ -1,13 +1,57 @@
 {
   "kind": "youtube#searchListResponse",
-  "etag": "x_V8tmDAF6poZAWlCprH8QloSnk",
+  "etag": "jSWOftPDXLnLFKfLySnbzhvgUww",
   "nextPageToken": "CDIQAA",
   "regionCode": "US",
   "pageInfo": {
-    "totalResults": 432,
+    "totalResults": 433,
     "resultsPerPage": 50
   },
   "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "mNq_nF3hCrSfBcokp6E_IeTaZOY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "StF48JAyq2M"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-26T18:39:52Z",
+        "channelId": "UCLuWhw8fYakYDzM9SlNXVKg",
+        "title": "Culto de Quarta - Ir. Maria José",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/StF48JAyq2M/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/StF48JAyq2M/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/StF48JAyq2M/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/StF48JAyq2M/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/StF48JAyq2M/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "IGREJA NOVA VIDA DE BOTAFOGO",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-26T18:39:52Z"
+      }
+    },
     {
       "kind": "youtube#searchResult",
       "etag": "u-7ujc28sAaZVZsfItnzSgH3pCI",
@@ -94,50 +138,6 @@
         "channelTitle": "IGREJA NOVA VIDA DE BOTAFOGO",
         "liveBroadcastContent": "none",
         "publishTime": "2026-12-17T16:13:46Z"
-      }
-    },
-    {
-      "kind": "youtube#searchResult",
-      "etag": "PGSlo-mfEUdumdLcMbY8O8tpjA8",
-      "id": {
-        "kind": "youtube#video",
-        "videoId": "vxekqPwEnUI"
-      },
-      "snippet": {
-        "publishedAt": "2026-12-14T02:33:24Z",
-        "channelId": "UCLuWhw8fYakYDzM9SlNXVKg",
-        "title": "A Boca Fala do Que o Coração Está Cheio - Pr. Luiz Carlos",
-        "description": "",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/vxekqPwEnUI/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/vxekqPwEnUI/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/vxekqPwEnUI/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/vxekqPwEnUI/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/vxekqPwEnUI/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "IGREJA NOVA VIDA DE BOTAFOGO",
-        "liveBroadcastContent": "none",
-        "publishTime": "2026-12-14T02:33:24Z"
       }
     }
   ]
