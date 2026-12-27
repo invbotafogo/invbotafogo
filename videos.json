@@ -1,13 +1,57 @@
 {
   "kind": "youtube#searchListResponse",
-  "etag": "9PeIxOlGsvz4s1LwnaXz11sZxtQ",
+  "etag": "-FpHI8ayk74ojf89k_RG5sXWqac",
   "nextPageToken": "CDIQAA",
   "regionCode": "US",
   "pageInfo": {
-    "totalResults": 433,
+    "totalResults": 435,
     "resultsPerPage": 50
   },
   "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "JeDizottGqwHs3fSTbMb8hjJHV0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "un2Wvn7WxGg"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-27T16:36:25Z",
+        "channelId": "UCLuWhw8fYakYDzM9SlNXVKg",
+        "title": "Disciplina: Prova de Amor - Pr. Marcio Soares",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/un2Wvn7WxGg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/un2Wvn7WxGg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/un2Wvn7WxGg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/un2Wvn7WxGg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/un2Wvn7WxGg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "IGREJA NOVA VIDA DE BOTAFOGO",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-27T16:36:25Z"
+      }
+    },
     {
       "kind": "youtube#searchResult",
       "etag": "mNq_nF3hCrSfBcokp6E_IeTaZOY",
@@ -94,50 +138,6 @@
         "channelTitle": "IGREJA NOVA VIDA DE BOTAFOGO",
         "liveBroadcastContent": "none",
         "publishTime": "2026-12-23T03:11:29Z"
-      }
-    },
-    {
-      "kind": "youtube#searchResult",
-      "etag": "0YVUupNYrvsTsqXzibXYA6fa1As",
-      "id": {
-        "kind": "youtube#video",
-        "videoId": "M-SpZTn6vQ0"
-      },
-      "snippet": {
-        "publishedAt": "2026-12-17T16:13:46Z",
-        "channelId": "UCLuWhw8fYakYDzM9SlNXVKg",
-        "title": "Inabaláveis na Guerra: Os 3 Pilares da Maturidade Cristã - Pr. Marcio Soares",
-        "description": "",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/M-SpZTn6vQ0/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/M-SpZTn6vQ0/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/M-SpZTn6vQ0/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/M-SpZTn6vQ0/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/M-SpZTn6vQ0/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "IGREJA NOVA VIDA DE BOTAFOGO",
-        "liveBroadcastContent": "none",
-        "publishTime": "2026-12-17T16:13:46Z"
       }
     }
   ]
