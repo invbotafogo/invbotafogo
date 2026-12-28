@@ -3,6 +3,7 @@ import { useLocation } from 'react-router-dom';
 import { HeroHome } from '../components/home/HeroHome';
 import { EdCalendar } from '../components/home/EdCalendar';
 import { EdDevocional } from '../components/home/EdDevocional';
+import { EdCortes } from '../components/home/EdCortes';
 import { EdLocation } from '../components/home/EdLocation';
 import { EdHistory } from '../components/home/EdHistory';
 import { FooterSlot } from '../components/layout/Footer';
@@ -43,6 +44,8 @@ export default function Home() {
           {/* Devocional do dia: entra logo após a programação, ainda alto na
               página, porque é o conteúdo que muda todo dia e dá motivo para
               a pessoa voltar. */}
+          {/* Reels do Instagram com #palavradedeus (workflow atualizar-cortes). */}
+          <EdCortes />
           <EdLocation />
           {/* Linha fina dourada separando "Localização" de "Nossa história". */}
           <hr className="ed-divider" aria-hidden="true" />
