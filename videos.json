@@ -1,13 +1,57 @@
 {
   "kind": "youtube#searchListResponse",
-  "etag": "PJND2eXtoH4MceCPESZkz9fjHlY",
+  "etag": "vfjx4B0nBdiaotfRCdXfJU57A9I",
   "nextPageToken": "CDIQAA",
   "regionCode": "US",
   "pageInfo": {
-    "totalResults": 437,
+    "totalResults": 438,
     "resultsPerPage": 50
   },
   "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "0mUsDB_-0W40wZkhDat7XuAZf_I",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "gZo6XmKad0M"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-28T02:40:48Z",
+        "channelId": "UCLuWhw8fYakYDzM9SlNXVKg",
+        "title": "Jesus: O Presente Que o Mundo Não Reconheceu - Pr. Luiz Carlos",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/gZo6XmKad0M/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/gZo6XmKad0M/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/gZo6XmKad0M/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/gZo6XmKad0M/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/gZo6XmKad0M/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "IGREJA NOVA VIDA DE BOTAFOGO",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-28T02:40:48Z"
+      }
+    },
     {
       "kind": "youtube#searchResult",
       "etag": "JeDizottGqwHs3fSTbMb8hjJHV0",
@@ -94,50 +138,6 @@
         "channelTitle": "IGREJA NOVA VIDA DE BOTAFOGO",
         "liveBroadcastContent": "none",
         "publishTime": "2026-12-26T18:39:52Z"
-      }
-    },
-    {
-      "kind": "youtube#searchResult",
-      "etag": "u-7ujc28sAaZVZsfItnzSgH3pCI",
-      "id": {
-        "kind": "youtube#video",
-        "videoId": "8BVAFTGJ-rQ"
-      },
-      "snippet": {
-        "publishedAt": "2026-12-23T03:11:29Z",
-        "channelId": "UCLuWhw8fYakYDzM9SlNXVKg",
-        "title": "A Fé Determina o Jeito de Deus Agir - Pr. Luiz Carlos",
-        "description": "",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/8BVAFTGJ-rQ/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/8BVAFTGJ-rQ/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/8BVAFTGJ-rQ/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/8BVAFTGJ-rQ/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/8BVAFTGJ-rQ/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "IGREJA NOVA VIDA DE BOTAFOGO",
-        "liveBroadcastContent": "none",
-        "publishTime": "2026-12-23T03:11:29Z"
       }
     }
   ]
