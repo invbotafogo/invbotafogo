@@ -6,7 +6,7 @@ import { QUANTIDADE_CORTES } from '../../lib/instagram';
 
 /**
  * Seção "Últimos cortes": os Reels da igreja adicionados pelo formulário do
- * GitHub (workflow cortes.yml), do mais novo para o mais antigo. Cada card
+ * GitHub (workflow cortes.yml), do post mais novo para o mais antigo. Cada card
  * abre o Reel no Instagram.
  *
  * Sem cortes (JSON ainda não gerado ou fora do ar), a seção some inteira em

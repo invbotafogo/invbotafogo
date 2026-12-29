@@ -20,7 +20,7 @@ export interface Corte {
   link: string;
   /** Capa vertical do Reel, servida pela branch `data`. Nula se o Instagram não a entregou. */
   capa: string | null;
-  /** Quando o corte foi adicionado ao site. */
+  /** Quando o Reel foi postado no Instagram. */
   publicadoEm: string | null;
 }
 

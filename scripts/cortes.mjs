@@ -44,6 +44,29 @@ const dados = existsSync(arquivoJson)
 const outros = (dados.cortes ?? []).filter((c) => c.id !== codigo);
 
 /**
+ * Quando o Reel foi postado, tirado do próprio código do link: o código é o
+ * número do post em base 64, e os bits altos desse número são os
+ * milissegundos desde 2011-08-24 (o início da contagem do Instagram).
+ * Não precisa perguntar nada ao Instagram.
+ */
+const ALFABETO = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_';
+const INICIO_INSTAGRAM_MS = 1314220021721n;
+
+function dataDoCodigo(cod) {
+  let numero = 0n;
+  for (const letra of cod) {
+    const valor = ALFABETO.indexOf(letra);
+    if (valor < 0) return null;
+    numero = numero * 64n + BigInt(valor);
+  }
+  const data = new Date(Number((numero >> 23n) + INICIO_INSTAGRAM_MS));
+  /* Data fora do razoável: código estranho, melhor não inventar. */
+  return data.getFullYear() >= 2011 && data <= new Date(Date.now() + 86_400_000)
+    ? data.toISOString()
+    : null;
+}
+
+/**
  * O título do card: o primeiro parágrafo da legenda que não seja o convite
  * fixo ("Esse vídeo falou com você? Te esperamos no culto…") nem só hashtags.
  */
@@ -114,11 +137,21 @@ if (acao === 'remover') {
     legenda,
     link: `https://www.instagram.com/reel/${codigo}/`,
     capa,
-    publicadoEm: new Date().toISOString(),
+    publicadoEm: dataDoCodigo(codigo) ?? new Date().toISOString(),
   };
   dados.cortes = [novo, ...outros];
   console.log(`Corte adicionado: ${novo.titulo || codigo}`);
 }
+
+/*
+ * Do post mais novo para o mais antigo, pela data de postagem no Instagram —
+ * não pela ordem em que foram adicionados. A data é recalculada em todos,
+ * o que também corrige cortes antigos que guardavam o dia do cadastro.
+ */
+for (const corte of dados.cortes) {
+  corte.publicadoEm = dataDoCodigo(corte.id) ?? corte.publicadoEm;
+}
+dados.cortes.sort((a, b) => String(b.publicadoEm).localeCompare(String(a.publicadoEm)));
 
 /* Passou do limite: os mais antigos saem, com as capas. */
 for (const velho of dados.cortes.slice(LIMITE)) {
