@@ -30,7 +30,8 @@ concurrency:
 
 jobs:
   corte:
-    runs-on: ubuntu-latest
+    # O Playwright ainda não instala o Chromium no Ubuntu 26.04 (o ubuntu-latest).
+    runs-on: ubuntu-24.04
     steps:
       - name: Clonar o repositório
         uses: actions/checkout@v4
