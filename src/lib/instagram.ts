@@ -1,8 +1,8 @@
 /**
- * Consome o cortes.json gerado pelo workflow atualizar-cortes.yml na branch
- * `data`. O workflow busca os Reels do Instagram da igreja que têm a hashtag
- * #palavradedeus e guarda a capa de cada um ao lado do JSON, porque os links
- * de imagem do Instagram expiram em poucos dias.
+ * Consome o cortes.json da branch `data`, mantido pelo workflow cortes.yml:
+ * no GitHub, Actions → "Adicionar ou remover corte", cola-se o link do Reel e
+ * o workflow guarda o corte, com a capa ao lado do JSON (os endereços de
+ * imagem do Instagram expiram em poucos dias).
  */
 
 const DATA_RAW_BASE = 'https://raw.githubusercontent.com/invbotafogo/invbotafogo/refs/heads/data';
@@ -14,17 +14,19 @@ export const QUANTIDADE_CORTES = 4;
 
 export interface Corte {
   id: string;
-  /** Primeira frase da legenda, sem hashtags. */
+  /** A frase principal da legenda, sem hashtags. */
   titulo: string;
   /** Endereço do Reel no Instagram. */
   link: string;
-  /** Capa vertical do Reel, servida pela branch `data`. */
-  capa: string;
+  /** Capa vertical do Reel, servida pela branch `data`. Nula se o Instagram não a entregou. */
+  capa: string | null;
+  /** Quando o corte foi adicionado ao site. */
   publicadoEm: string | null;
 }
 
 interface CorteBruto {
   id?: string;
+  titulo?: string;
   legenda?: string;
   link?: string;
   capa?: string;
@@ -32,8 +34,8 @@ interface CorteBruto {
 }
 
 /**
+ * Reserva, para corte sem `titulo` no JSON:
  * "Deus não desiste de você ✨ #palavradedeus #fé" → "Deus não desiste de você ✨".
- * Fica só a primeira linha, sem hashtags nem menções soltas no fim.
  */
 export function tituloDaLegenda(legenda: string): string {
   const primeiraLinha = legenda.split('\n').find((linha) => linha.trim()) ?? '';
@@ -48,12 +50,12 @@ export function parseCortes(data: unknown): Corte[] {
   if (!Array.isArray(lista)) return [];
 
   return lista
-    .filter((c) => c?.id && c.link && c.capa)
+    .filter((c) => c?.id && c.link)
     .map((c) => ({
       id: c.id!,
-      titulo: tituloDaLegenda(c.legenda ?? ''),
+      titulo: c.titulo || tituloDaLegenda(c.legenda ?? ''),
       link: c.link!,
-      capa: /^https?:\/\//.test(c.capa!) ? c.capa! : `${DATA_RAW_BASE}/${c.capa}`,
+      capa: !c.capa ? null : /^https?:\/\//.test(c.capa) ? c.capa : `${DATA_RAW_BASE}/${c.capa}`,
       publicadoEm: c.publicadoEm ?? null,
     }))
     .slice(0, QUANTIDADE_CORTES);

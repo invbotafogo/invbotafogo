@@ -1,0 +1,65 @@
+name: Adicionar ou remover corte
+
+# Formulário para pôr um Reel no bloco "Últimos cortes" da página inicial:
+# Actions → "Adicionar ou remover corte" → Run workflow → colar o link.
+# Só quem tem acesso ao repositório consegue rodar.
+
+on:
+  workflow_dispatch:
+    inputs:
+      link:
+        description: 'Link do Reel (no Instagram: Compartilhar → Copiar link)'
+        required: true
+        type: string
+      acao:
+        description: 'O que fazer'
+        required: true
+        default: adicionar
+        type: choice
+        options:
+          - adicionar
+          - remover
+
+permissions:
+  contents: write
+
+# Dois envios seguidos não brigam pelo mesmo cortes.json.
+concurrency:
+  group: cortes
+  cancel-in-progress: false
+
+jobs:
+  corte:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Clonar o repositório
+        uses: actions/checkout@v4
+
+      - name: Clonar a branch data
+        uses: actions/checkout@v4
+        with:
+          ref: data
+          path: data
+
+      - name: Instalar o navegador
+        run: |
+          npm install --no-save --no-package-lock playwright@1.57.0
+          npx playwright install --with-deps chromium
+
+      - name: Atualizar o cortes.json
+        env:
+          LINK: ${{ inputs.link }}
+          ACAO: ${{ inputs.acao }}
+        run: node scripts/cortes.mjs "$ACAO" "$LINK" data
+
+      - name: Publicar na branch data
+        working-directory: data
+        env:
+          LINK: ${{ inputs.link }}
+          ACAO: ${{ inputs.acao }}
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@github.com"
+          git add -A cortes.json cortes
+          git commit -m "Cortes: $ACAO $LINK" || echo "Sem mudanças"
+          git push origin data

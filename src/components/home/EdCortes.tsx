@@ -4,8 +4,9 @@ import { formatarPublicacao } from '../../lib/youtube';
 import { useCortes } from '../../hooks/useCortes';
 
 /**
- * Seção "Últimos cortes": os Reels mais recentes do Instagram da igreja com a
- * hashtag #palavradedeus. Cada card abre o Reel no Instagram.
+ * Seção "Últimos cortes": os Reels da igreja adicionados pelo formulário do
+ * GitHub (workflow cortes.yml), do mais novo para o mais antigo. Cada card
+ * abre o Reel no Instagram.
  *
  * Sem cortes (JSON ainda não gerado ou fora do ar), a seção some inteira em
  * vez de mostrar um bloco vazio.
@@ -33,8 +34,12 @@ export function EdCortes() {
           : cortes.map((corte) => (
               <li key={corte.id} className="corte">
                 <a href={corte.link} target="_blank" rel="noreferrer">
-                  <span className="corte-capa">
-                    <img src={corte.capa} alt="" loading="lazy" />
+                  <span className={corte.capa ? 'corte-capa' : 'corte-capa corte-sem-capa'}>
+                    {corte.capa ? (
+                      <img src={corte.capa} alt="" loading="lazy" />
+                    ) : (
+                      <i className="fa-brands fa-instagram corte-sem-capa-icone" aria-hidden="true" />
+                    )}
                     <i className="fa-solid fa-play corte-play" aria-hidden="true" />
                     <i className="fa-brands fa-instagram corte-selo" aria-hidden="true" />
                   </span>

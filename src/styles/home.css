@@ -1153,6 +1153,18 @@
     transition: transform .4s ease;
 }
 
+.section-index .corte-sem-capa {
+    display: grid;
+    place-items: center;
+    background: linear-gradient(160deg, rgba(230, 178, 62, .22), rgba(20, 20, 22, .9) 70%);
+}
+
+.section-index .corte-sem-capa-icone {
+    font-size: 44px;
+    color: var(--gold-hi);
+    opacity: .8;
+}
+
 .section-index .corte-capa::after {
     content: '';
     position: absolute;
