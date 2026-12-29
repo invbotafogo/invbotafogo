@@ -2,6 +2,7 @@ import { ArrowRight } from './icons';
 import { REDES } from '../../lib/constants';
 import { formatarPublicacao } from '../../lib/youtube';
 import { useCortes } from '../../hooks/useCortes';
+import { QUANTIDADE_CORTES } from '../../lib/instagram';
 
 /**
  * Seção "Últimos cortes": os Reels da igreja adicionados pelo formulário do
@@ -28,7 +29,7 @@ export function EdCortes() {
 
       <ul className="cortes-lista" aria-busy={carregando}>
         {carregando
-          ? Array.from({ length: 4 }, (_, i) => (
+          ? Array.from({ length: QUANTIDADE_CORTES }, (_, i) => (
               <li key={i} className="corte corte-carregando" aria-hidden="true" />
             ))
           : cortes.map((corte) => (

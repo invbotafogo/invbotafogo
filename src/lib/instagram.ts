@@ -10,7 +10,7 @@ const DATA_RAW_BASE = 'https://raw.githubusercontent.com/invbotafogo/invbotafogo
 export const CORTES_JSON_URL = `${DATA_RAW_BASE}/cortes.json`;
 
 /** Quantos cortes aparecem na página inicial. */
-export const QUANTIDADE_CORTES = 4;
+export const QUANTIDADE_CORTES = 3;
 
 export interface Corte {
   id: string;
